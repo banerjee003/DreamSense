@@ -21,12 +21,6 @@ DreamSense is an AI-based system that analyzes EEG signals during sleep to inter
 
 ---
 
-## 🧠 Dataset
-- Sleep-EDF Expanded Dataset (PhysioNet)  
-  https://physionet.org/content/sleep-edfx/1.0.0/
-
----
-
 ## 🔬 Methodology
 - EEG signal preprocessing  
 - Feature extraction (Delta, Theta, Alpha, Beta bands)  
